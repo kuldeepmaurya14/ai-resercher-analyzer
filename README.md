@@ -539,10 +539,10 @@ MIT License - See LICENSE file for details
 
 ## 👨‍💼 Author
 
-**Tejas Pande**  
+**Kuldeep Kumar Maurya**  
 Computer Science Engineering Student | AI/GenAI Developer  
-GitHub: [@tejaspande](https://github.com)  
-LinkedIn: [Tejas Pande](https://linkedin.com)
+GitHub: [github.com/kuldeepmaurya14]  
+LinkedIn: [https://www.linkedin.com/in/kuldeep-maurya-835a1a28a]
 
 ---
 
